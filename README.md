@@ -44,7 +44,7 @@ storage that appears in no listing.
 
 ### 🛠️ Technical Toolkit
 
-- **AWS**: S3, Glue, Athena — project work, expanding weekly through the labs
+- **AWS**: IAM, S3, CloudTrail, Budgets, Organizations — built with Terraform, tested and torn down weekly in the labs; Glue and Athena from project work
 - **Other cloud**: Azure (Data Factory, Blob Storage, Azure SQL), Google Cloud Platform
 - **Languages**: Python, SQL (PostgreSQL, BigQuery, SQLite), R, Bash
 - **Data engineering**: ETL pipelines, data modeling, entity resolution, Terraform
