@@ -36,9 +36,9 @@ went wrong. A successful `terraform apply` is not treated as evidence.
 | **Phase 7** | Governance & ML — QuickSight, lineage, PII masking, SageMaker, Bedrock |
 | **Phase 8** | Observability, cost, capstone |
 
-Latest: **[Lab 01 — Account foundations](https://preethi-somaraju.github.io/blog/aws-lab-01-account-foundations.html)**
-— why the budget alarm is the first resource an account should have, and what
-happens when you ask S3 to make a bucket public while Block Public Access is on.
+Latest: **[Lab 03 — S3 as a data lake](https://preethi-somaraju.github.io/blog/aws-lab-03-s3-data-lake.html)**
+— a bucket that refuses writes outside its own zones, and 5 MiB of billed
+storage that appears in no listing.
 
 ---
 
